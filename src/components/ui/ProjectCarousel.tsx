@@ -67,7 +67,8 @@ export function ProjectCarousel({ slides, projectTitle, className = '' }: Projec
       role="region"
       aria-label={`${projectTitle} image carousel`}
     >
-      <div className="relative h-40 md:h-44">
+      <div className="relative h-52 md:h-52 mb-2
+      ">
         <AnimatePresence initial={false} mode="popLayout">
           <motion.div
             key={index}
@@ -81,7 +82,7 @@ export function ProjectCarousel({ slides, projectTitle, className = '' }: Projec
               <img
                 src={slides[index].src}
                 alt={slides[index].caption}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
                 loading="lazy"
               />
             ) : (

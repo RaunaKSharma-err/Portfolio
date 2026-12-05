@@ -9,8 +9,8 @@ export interface Profile {
   website: string;
   cvUrl: string;
   socials: {
-    github: string; // TODO: replace with real GitHub URL
-    linkedin: string; // TODO: replace with real LinkedIn URL
+    github: string;
+    linkedin: string;
   };
   availability: string;
   about: string[];
@@ -35,11 +35,11 @@ export const profile: Profile = {
   location: 'Birgunj, Nepal',
   email: 'ritikraunaksharma@gmail.com',
   phone: '+977 9812289303',
-  website: 'raunaksharma.lovestoblog.com',
+  website: 'raunaksharma.site.je',
   cvUrl: '/Raunak_Sharma_CV.pdf',
   socials: {
-    github: 'https://github.com/raunaksharma', // TODO: replace with real GitHub URL
-    linkedin: 'https://linkedin.com/in/raunaksharma', // TODO: replace with real LinkedIn URL
+    github: 'https://github.com/RaunaKSharma-err', 
+    linkedin: 'https://www.linkedin.com/in/raunak-sharma-b193b62b5',
   },
   availability: 'Open to opportunities',
   about: [

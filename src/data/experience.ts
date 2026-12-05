@@ -13,6 +13,42 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+    id: 'town-taskers',
+    role: 'Full-Stack Developer',
+    company: 'Town Taskers Sewa & Solutions Pvt. Ltd.',
+    location: 'Birgunj, Nepal',
+    startDate: 'Mar 2024',
+    endDate: 'Nov 2025',
+    current: false,
+    description: 'Enterprise local services and task management platform.',
+    bullets: [
+      {
+        text: 'Architected and deployed the platform using Next.js (App Router), React and Node.js with ',
+        highlight: '99.9% uptime across production environments',
+      },
+      {
+        text: 'Engineered ',
+        highlight: '25+ RESTful APIs',
+        },
+      {
+        text: 'Implemented JWT authentication, role-based authorization and schema validation, driving customer retention up by ',
+        highlight: '32%',
+      },
+      {
+        text: 'Optimized SSR/SSG rendering and database access, cutting initial page loads from ',
+        highlight: '3.2s to 1.1s',
+      },
+      {
+        text: 'Achieved a ',
+        highlight: '98 Lighthouse performance score',
+      },
+      {
+        text: 'Designed dual relational and document data models in PostgreSQL and MongoDB for efficient multi-tenant transaction logging.',
+      },
+    ],
+    tech: ['Next.js', 'React', 'Node.js', 'PostgreSQL', 'MongoDB', 'JWT', 'SSR/SSG'],
+  },
+  {
     id: 'ney',
     role: 'IT Head & Digital Strategy Lead',
     company: 'Nepal Emerging Youth (NEY)',
@@ -69,42 +105,7 @@ export const experiences: Experience[] = [
     ],
     tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'REST APIs', 'Accessibility'],
   },
-  {
-    id: 'town-taskers',
-    role: 'Full-Stack Developer',
-    company: 'Town Taskers Sewa & Solutions Pvt. Ltd.',
-    location: 'Birgunj, Nepal',
-    startDate: 'Mar 2024',
-    endDate: 'Nov 2025',
-    current: false,
-    description: 'Enterprise local services and task management platform.',
-    bullets: [
-      {
-        text: 'Architected and deployed the platform using Next.js (App Router), React and Node.js with ',
-        highlight: '99.9% uptime across production environments',
-      },
-      {
-        text: 'Engineered ',
-        highlight: '25+ RESTful APIs',
-        },
-      {
-        text: 'Implemented JWT authentication, role-based authorization and schema validation, driving customer retention up by ',
-        highlight: '32%',
-      },
-      {
-        text: 'Optimized SSR/SSG rendering and database access, cutting initial page loads from ',
-        highlight: '3.2s to 1.1s',
-      },
-      {
-        text: 'Achieved a ',
-        highlight: '98 Lighthouse performance score',
-      },
-      {
-        text: 'Designed dual relational and document data models in PostgreSQL and MongoDB for efficient multi-tenant transaction logging.',
-      },
-    ],
-    tech: ['Next.js', 'React', 'Node.js', 'PostgreSQL', 'MongoDB', 'JWT', 'SSR/SSG'],
-  },
+  
 ];
 
 export const leadership = {

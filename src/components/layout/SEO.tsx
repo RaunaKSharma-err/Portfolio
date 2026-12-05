@@ -7,7 +7,7 @@ interface SEOProps {
   path?: string;
 }
 
-const siteUrl = 'https://raunaksharma.lovestoblog.com'; // TODO: replace with production domain
+const siteUrl = 'https://raunaksharma.site.je';
 
 export function SEO({ title, description, path = '/' }: SEOProps) {
   const fullTitle = `${title} | ${profile.name}`;
